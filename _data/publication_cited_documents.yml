@@ -4,12 +4,12 @@ papers:
       query:
       - '5554083676653175677'
       - '10581113726319067053'
-      citations: 77
+      citations: 79
       documents:
       - title: A Survey on AI Agent Harness
         link: https://www.researchgate.net/profile/Zhongwei-Xie-3/publication/404675561_A_Survey_on_AI_Agent_Harness/links/6a187d5c2f87006ac07dc739/A-Survey-on-AI-Agent-Harness.pdf
       - title: 'Agent harness engineering: A survey'
-        link: https://openreview.net/pdf?id=eONq7FdiHa
+        link: https://openreview.net/forum?id=3hXEPbG0dh
       - title: 'Agent harness for large language model agents: A survey'
         link: https://www.preprints.org/manuscript/202604.0428?utm_source=blog&utm_medium=externo&utm_campaign=blog&utm_term=link-2&utm_content=harness-em-ia
       - title: 'Agent-world: Scaling real-world environment synthesis for evolving general agent intelligence'
@@ -40,7 +40,7 @@ papers:
       - title: 'AutoSaddler: Automatic harness optimization with durable updates from agent execution traces'
         link: https://arxiv.org/abs/2608.23041
         arxiv_id: '2608.23041'
-      - title: 'Beyond the Model: Demystifying Harness Effects in Software Engineering Agents'
+      - title: 'Beyond the model: Demystifying harness effects in software engineering agents'
         link: https://arxiv.org/abs/2609.32459
         arxiv_id: '2609.32459'
       - title: Can Large Language Models Approximate Human Editorial Judgment?
@@ -58,7 +58,7 @@ papers:
         link: https://arxiv.org/abs/2609.33123
         arxiv_id: '2609.33123'
       - title: 'Context scaling: A new frontier of AI scaling'
-        link: https://www.the-innovation.org/article/doi/10.59717/ipj.aiplus.2026.100010
+        link: https://www.the-innovation.org/ai-plus/article/doi/10.59717/ipj.aiplus.2026.100010
       - title: 'Control-Plane Placement and Memory Substrates in Modern Agentic AI: A Comparative Method for Prompt-Native Systems, Agent Shells, and Durable Runtimes'
         link: https://reference-global.com/article/10.2478/lpts-2026-0036
       - title: 'COVENANT: Natural-language workflow compilation for aligned agent execution'
@@ -92,6 +92,8 @@ papers:
       - title: 'From Question Answering to Task Completion: A Survey on Agent System and Harness Design'
         link: https://arxiv.org/abs/2606.20683
         arxiv_id: '2606.20683'
+      - title: 'GENE: Generalizable Need-Driven Evolution of Coding Agents with Post-Evolution Verification'
+        link: https://ieeexplore.ieee.org/abstract/document/11769263/
       - title: 'HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation'
         link: https://arxiv.org/abs/2610.19654
         arxiv_id: '2610.19654'
@@ -142,6 +144,8 @@ papers:
       - title: 'LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering'
         link: https://arxiv.org/abs/2608.28281
         arxiv_id: '2608.28281'
+      - title: Making Agent Harnesses Readable Lets Teams Edit Agent Behavior Without Breaking It
+        link: https://hackernoon.com/making-agent-harnesses-readable-lets-teams-edit-agent-behavior-without-breaking-it
       - title: 'Making waves: Emerging risks as regulatory mismatch meets automation in llm-agents like openclaw for water treatment and environmental infrastructure'
         link: https://www.sciencedirect.com/science/article/pii/S0043135426015368
       - title: 'MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation'
@@ -222,8 +226,12 @@ papers:
         arxiv_id: '2609.13889'
     semantic_scholar:
       query: arXiv:2603.25723
-      citations: 62
+      citations: 64
       documents:
+      - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
+        link: https://www.semanticscholar.org/paper/5a4e2178ecc441ad71ff5010e56843b265666f60
+        arxiv_id: '2609.04218'
+        doi: 10.48550/arxiv.2609.04218
       - title: 'Agentic MIP Research: Accelerated Constraint Handler Generation'
         link: https://www.semanticscholar.org/paper/4ce8ae242c5783853a64b92cd4160141cf8fb23a
         arxiv_id: '2605.09186'
@@ -288,6 +296,9 @@ papers:
         link: https://www.semanticscholar.org/paper/1c24067f845914060dc96766f32556953ae0d337
         arxiv_id: '2608.28590'
         doi: 10.48550/arxiv.2608.28590
+      - title: 'EfficientSkill: Learning Skills for Token-Efficient Multi-Turn Agents'
+        link: https://www.semanticscholar.org/paper/7e8c28f802ec73a0af23999272bdf12e247f40d4
+        arxiv_id: '2611.19823'
       - title: 'EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents'
         link: https://www.semanticscholar.org/paper/32a47ea700703b124b598669953d31ab47e33b2c
         arxiv_id: '2609.05903'
@@ -461,7 +472,7 @@ papers:
         doi: 10.48550/arxiv.2607.09996
     ads:
       query: 2026arXiv260325723P
-      citations: 72
+      citations: 74
       documents:
       - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260904218K/abstract
@@ -546,6 +557,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260828590L/abstract
         arxiv_id: '2608.28590'
         doi: 10.48550/arxiv.2608.28590
+      - title: 'EfficientSkill: Learning Skills for Token-Efficient Multi-Turn Agents'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261119823S/abstract
+        arxiv_id: '2611.19823'
+        doi: 10.48550/arxiv.2611.19823
       - title: 'EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260905903L/abstract
         arxiv_id: '2609.05903'
@@ -554,6 +569,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261028815L/abstract
         arxiv_id: '2610.28815'
         doi: 10.48550/arxiv.2610.28815
+      - title: 'FreeForm Harness: A Mobile-Native Agent Harness for Open and Composable Extensions'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261104579Z/abstract
+        arxiv_id: '2611.04579'
+        doi: 10.48550/arxiv.2611.04579
       - title: 'From Agent Loops to Deterministic Graphs: Execution Lineage for Reproducible AI-Native Work'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260506365R/abstract
         arxiv_id: '2605.06365'
@@ -592,6 +611,7 @@ papers:
       - title: 'Harness-Zero: Harness Distillation via Agent-as-Harness'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260924974Y/abstract
         arxiv_id: '2609.24974'
+        doi: 10.48550/arxiv.2609.24974
       - title: 'HarnessBridge: Learnable Bidirectional Controller for LLM Agent Harness'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260612882W/abstract
         arxiv_id: '2606.12882'
@@ -753,6 +773,9 @@ papers:
       - title: 'From Experience to Evidence: Reliable Agent Evolution at Test Time'
         link: https://openreview.net/forum?id=ADwnqXA7s6
       - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
+        link: https://arxiv.org/abs/2611.18585
+        arxiv_id: '2611.18585'
+      - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
         link: https://www.researchgate.net/profile/Kaijie-Chen-5/publication/413651808_Read_Route_Patch_Robust_Test-Time_Evolution_for_LLM_Agents/links/6a8f456d726e0877c92c6523/Read-Route-Patch-Robust-Test-Time-Evolution-for-LLM-Agents.pdf
       - title: 'SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems'
         link: https://arxiv.org/abs/2606.03544
@@ -761,7 +784,7 @@ papers:
         link: https://openreview.net/forum?id=FAZM1G8JJZ
     semantic_scholar:
       query: arXiv:2510.26852
-      citations: 6
+      citations: 7
       documents:
       - title: Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition
         link: https://www.semanticscholar.org/paper/192fd3b5d9dbad85b386fdda9c244e0ad67f3e3d
@@ -774,6 +797,9 @@ papers:
         link: https://www.semanticscholar.org/paper/cd90d68127074b07c0bb55a66275ee2f3ee88a63
         arxiv_id: '2601.23219'
         doi: 10.48550/arxiv.2601.23219
+      - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
+        link: https://www.semanticscholar.org/paper/c437a93bf7f66b4a79a8cc36bb4115584f10e79b
+        arxiv_id: '2611.18585'
       - title: 'SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems'
         link: https://www.semanticscholar.org/paper/8787603312268b45d8e39daab6a741e8bb51b442
         arxiv_id: '2606.03544'
@@ -786,7 +812,7 @@ papers:
         arxiv_id: '2610.32483'
     ads:
       query: 2025arXiv251026852F
-      citations: 4
+      citations: 6
       documents:
       - title: Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261012341Y/abstract
@@ -804,6 +830,14 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2025arXiv251015746Y/abstract
         arxiv_id: '2510.15746'
         doi: 10.48550/arxiv.2510.15746
+      - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261118585C/abstract
+        arxiv_id: '2611.18585'
+        doi: 10.48550/arxiv.2611.18585
+      - title: 'Trace2Eval: Contextualized Evaluation of Coding Agents from Real-World Traces'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261106506S/abstract
+        arxiv_id: '2611.06506'
+        doi: 10.48550/arxiv.2611.06506
   pan2026sagequantitativeevaluationsocialized:
     google_scholar:
       query: []
