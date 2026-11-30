@@ -45,7 +45,7 @@ papers:
         arxiv_id: '2609.32459'
       - title: Can Large Language Models Approximate Human Editorial Judgment?
         link: https://indexerlabs.com/IndexerLabs_Overlap_Report.pdf
-      - title: 'CineForge: Self-Improving Agents for Long-Horizon Video Generation'
+      - title: 'Cineforge: Self-improving agents for long-horizon video generation'
         link: https://arxiv.org/abs/2608.29621
         arxiv_id: '2608.29621'
       - title: Code as agent harness
@@ -141,7 +141,7 @@ papers:
         arxiv_id: '2608.25593'
       - title: 'Loop Engineering for Agentic Software Systems: LEAF Architecture, Pattern Taxonomy, Use Cases, Evaluation, Challenges and Future Directions'
         link: https://onlinelibrary.wiley.com/doi/abs/10.1111/exsy.70442
-      - title: 'LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering'
+      - title: 'LoopArena: Benchmarking models as runtime controllers for loop engineering'
         link: https://arxiv.org/abs/2608.28281
         arxiv_id: '2608.28281'
       - title: Making Agent Harnesses Readable Lets Teams Edit Agent Behavior Without Breaking It
@@ -226,7 +226,7 @@ papers:
         arxiv_id: '2609.13889'
     semantic_scholar:
       query: arXiv:2603.25723
-      citations: 64
+      citations: 67
       documents:
       - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
         link: https://www.semanticscholar.org/paper/5a4e2178ecc441ad71ff5010e56843b265666f60
@@ -278,6 +278,10 @@ papers:
         link: https://www.semanticscholar.org/paper/3e154688e93c7bcc30d64debf7615868bdd8bbaa
         arxiv_id: '2609.33123'
         doi: 10.48550/arxiv.2609.33123
+      - title: 'Context scaling: A new frontier of AI scaling'
+        link: https://www.semanticscholar.org/paper/ad7879b5f2e6e7272888621c31e6ce0f1e3f37ba
+        arxiv_id: '2611.33160'
+        doi: 10.59717/ipj.aiplus.2026.100010
       - title: Contextual Representation Flow Across Depth in State-Space and Transformer Architectures
         link: https://www.semanticscholar.org/paper/f13c4195ee777fe70d711671703f62fb8184b64b
         arxiv_id: '2510.06640'
@@ -306,6 +310,9 @@ papers:
       - title: Execution Control Harness for Governed LLM-Based Code Generation
         link: https://www.semanticscholar.org/paper/c8164999a82ffee41fe32afc45a4b7349c106be1
         doi: 10.1109/iisa71656.2026.11705535
+      - title: 'Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes'
+        link: https://www.semanticscholar.org/paper/ce9e387921def5aed6ad74dc8a2181877b5550ce
+        arxiv_id: '2611.27090'
       - title: 'FreeForm Harness: A Mobile-Native Agent Harness for Open and Composable Extensions'
         link: https://www.semanticscholar.org/paper/eb06e0afa65ed657bf7d4fc4d4458db96247e5c0
         arxiv_id: '2611.04579'
@@ -377,6 +384,9 @@ papers:
         link: https://www.semanticscholar.org/paper/b1e7c6c4c8d9dcfb7c8c8961c9428db036c61d9e
         arxiv_id: '2607.14159'
         doi: 10.48550/arxiv.2607.14159
+      - title: 'MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents'
+        link: https://www.semanticscholar.org/paper/10dd62cbf1781518141efddfb299529dd321ca52
+        arxiv_id: '2611.27646'
       - title: 'OCELOT: Inference-Leakage Budgets for Privacy-Preserving LLM Agents'
         link: https://www.semanticscholar.org/paper/120aa7a7375575257a4319faae8e3bcf1cd4650f
         arxiv_id: '2606.12341'
@@ -472,7 +482,7 @@ papers:
         doi: 10.48550/arxiv.2607.09996
     ads:
       query: 2026arXiv260325723P
-      citations: 74
+      citations: 77
       documents:
       - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260904218K/abstract
@@ -534,6 +544,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260933123Z/abstract
         arxiv_id: '2609.33123'
         doi: 10.48550/arxiv.2609.33123
+      - title: 'Context Scaling: A New Frontier of AI Scaling'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261133160Q/abstract
+        arxiv_id: '2611.33160'
+        doi: 10.48550/arxiv.2611.33160
       - title: 'Control-Plane Placement and Memory Substrates in Modern Agentic AI: A Comparative Method for Prompt-Native Systems, Agent Shells, and Durable Runtimes'
         link: https://ui.adsabs.harvard.edu/abs/2026LatJP..63...46B/abstract
         doi: 10.2478/lpts-2026-0036
@@ -565,6 +579,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260905903L/abstract
         arxiv_id: '2609.05903'
         doi: 10.48550/arxiv.2609.05903
+      - title: 'Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261127090H/abstract
+        arxiv_id: '2611.27090'
+        doi: 10.48550/arxiv.2611.27090
       - title: 'Forging More Tasks into Better Harnesses: Agentic Harness Evolution via Successive Scale Racing'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261028815L/abstract
         arxiv_id: '2610.28815'
@@ -654,6 +672,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260523981J/abstract
         arxiv_id: '2605.23981'
         doi: 10.48550/arxiv.2605.23981
+      - title: 'MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261127646C/abstract
+        arxiv_id: '2611.27646'
+        doi: 10.48550/arxiv.2611.27646
       - title: 'Nautilus: From One Prompt to Plug-and-Play Robot Learning'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260511665J/abstract
         arxiv_id: '2605.11665'
@@ -769,7 +791,7 @@ papers:
       citations: 5
       documents:
       - title: 'EvoLedger: Evidence-Preserving Test-Time Evolution for LLM Agents'
-        link: https://openreview.net/pdf?id=hPlWAXPb5l
+        link: https://www.researchgate.net/profile/Kaijie-Chen-5/publication/413652402_EvoLedger_Evidence-Preserving_Test-Time_Evolution_for_LLM_Agents/links/6a8f45aeb01e1c11dfe7fc12/EvoLedger-Evidence-Preserving-Test-Time-Evolution-for-LLM-Agents.pdf
       - title: 'From Experience to Evidence: Reliable Agent Evolution at Test Time'
         link: https://openreview.net/forum?id=ADwnqXA7s6
       - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
