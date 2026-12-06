@@ -4,7 +4,7 @@ papers:
       query:
       - '5554083676653175677'
       - '10581113726319067053'
-      citations: 79
+      citations: 80
       documents:
       - title: A Survey on AI Agent Harness
         link: https://www.researchgate.net/profile/Zhongwei-Xie-3/publication/404675561_A_Survey_on_AI_Agent_Harness/links/6a187d5c2f87006ac07dc739/A-Survey-on-AI-Agent-Harness.pdf
@@ -57,6 +57,9 @@ papers:
       - title: 'Compositional safety failures in harness evolution: Identification and runtime monitoring'
         link: https://arxiv.org/abs/2609.33123
         arxiv_id: '2609.33123'
+      - title: 'Context scaling: A new frontier of AI scaling'
+        link: https://arxiv.org/abs/2611.33160
+        arxiv_id: '2611.33160'
       - title: 'Context scaling: A new frontier of AI scaling'
         link: https://www.the-innovation.org/ai-plus/article/doi/10.59717/ipj.aiplus.2026.100010
       - title: 'Control-Plane Placement and Memory Substrates in Modern Agentic AI: A Comparative Method for Prompt-Native Systems, Agent Shells, and Durable Runtimes'
@@ -202,6 +205,9 @@ papers:
       - title: 'Statistical Priors for Implicit Preferences: Decoupling Skill Selection as a Local Harness in Personal Agents'
         link: https://arxiv.org/abs/2606.05828
         arxiv_id: '2606.05828'
+      - title: 'T2I-SEH: Towards Self-Evolving Text-to-Image Harness via Effect-Conditioned Harness Learning'
+        link: https://arxiv.org/abs/2611.38781
+        arxiv_id: '2611.38781'
       - title: Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations
         link: https://arxiv.org/abs/2608.17433
         arxiv_id: '2608.17433'
@@ -226,7 +232,7 @@ papers:
         arxiv_id: '2609.13889'
     semantic_scholar:
       query: arXiv:2603.25723
-      citations: 67
+      citations: 69
       documents:
       - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
         link: https://www.semanticscholar.org/paper/5a4e2178ecc441ad71ff5010e56843b265666f60
@@ -270,6 +276,9 @@ papers:
         link: https://www.semanticscholar.org/paper/a1b797abcee34f2afeb77a796516ad5810cbfa6d
         arxiv_id: '2608.29621'
         doi: 10.48550/arxiv.2608.29621
+      - title: 'ClawShiftBench: Measuring Cross-Contract Conclusion Portability in Skill-Dependent Agent Evaluation'
+        link: https://www.semanticscholar.org/paper/4528b9966c6ac67153cd7bfdb5fc01dda6964a70
+        arxiv_id: '2611.35510'
       - title: 'COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows'
         link: https://www.semanticscholar.org/paper/523634d4428176bcd737d6664ed400fb756a59a8
         arxiv_id: '2607.01709'
@@ -449,6 +458,9 @@ papers:
         link: https://www.semanticscholar.org/paper/9c1410f32500114b251e75da4674cc18deaa1c37
         arxiv_id: '2606.02540'
         doi: 10.48550/arxiv.2606.02540
+      - title: 'T2I-SEH: Towards Self-Evolving Text-to-Image Harness via Effect-Conditioned Harness Learning'
+        link: https://www.semanticscholar.org/paper/08aac972f19c345f22385534bfaf5104835affaf
+        arxiv_id: '2611.38781'
       - title: 'Table-as-Search: Agentic Information Seeking is Table Completion'
         link: https://www.semanticscholar.org/paper/a744ad91b70eed9947e773ab60265b6ad3466e37
         doi: 10.18653/v1/2026.findings-acl.743
