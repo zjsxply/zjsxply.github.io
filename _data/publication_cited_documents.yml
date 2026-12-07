@@ -272,6 +272,7 @@ papers:
       - title: Can Image Agents Complete Visual Commissions? A Benchmark and Modular Framework
         link: https://www.semanticscholar.org/paper/714d82d00e98f54d2714aa48f09e15fcdbf08bd4
         arxiv_id: '2610.39330'
+        doi: 10.48550/arxiv.2610.39330
       - title: 'CineForge: Self-Improving Agents for Long-Horizon Video Generation'
         link: https://www.semanticscholar.org/paper/a1b797abcee34f2afeb77a796516ad5810cbfa6d
         arxiv_id: '2608.29621'
@@ -301,6 +302,7 @@ papers:
       - title: 'Don''t Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons'
         link: https://www.semanticscholar.org/paper/d5eca343e925ce23d34e7522b4ba5511d985d7e6
         arxiv_id: '2610.31846'
+        doi: 10.48550/arxiv.2610.31846
       - title: 'Dr-DCI: Scaling Direct Corpus Interaction via Dynamic Workspace Expansion'
         link: https://www.semanticscholar.org/paper/aa6278a3fdab65afa144d5e562a13d183bedc74d
         arxiv_id: '2606.14885'
@@ -351,6 +353,7 @@ papers:
       - title: 'Harness-Search: Guiding Long-Horizon Search through Multi-Agent Coordination'
         link: https://www.semanticscholar.org/paper/316743c076e1bb5ef0e1db242e6f189f46d8bb50
         arxiv_id: '2610.05382'
+        doi: 10.48550/arxiv.2610.05382
       - title: 'Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents'
         link: https://www.semanticscholar.org/paper/188e4015ea1a4efcd7015ef6071a24bcf8a27a13
         arxiv_id: '2608.15008'
@@ -378,6 +381,7 @@ papers:
       - title: 'HASTE: Evolving Agent Harnesses Against Emerging Attacks Using Sparse Evidence'
         link: https://www.semanticscholar.org/paper/95cbbdba1638cd57d440ae22bffdc201e6dd3866
         arxiv_id: '2610.02920'
+        doi: 10.48550/arxiv.2610.02920
       - title: 'Intermediate Artifacts as First-Class Citizens: A Data Model for Durable Intermediate Artifacts in Agentic Systems'
         link: https://www.semanticscholar.org/paper/f089a82395ecdf29ca31d2cd535d1d96b0b0d3f3
         arxiv_id: '2605.12087'
@@ -389,6 +393,7 @@ papers:
       - title: 'MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation'
         link: https://www.semanticscholar.org/paper/2ff16251a6299fbb84763f3144ed028298fe3a32
         arxiv_id: '2610.15714'
+        doi: 10.48550/arxiv.2610.15714
       - title: 'MemoHarness: Agent Harnesses That Learn from Experience'
         link: https://www.semanticscholar.org/paper/b1e7c6c4c8d9dcfb7c8c8961c9428db036c61d9e
         arxiv_id: '2607.14159'
@@ -430,6 +435,7 @@ papers:
       - title: Scaling Inference-Time Compute with Teams of Coding Agents
         link: https://www.semanticscholar.org/paper/024e959e1c4d8d4730a3f92d405a2e787a7b8181
         arxiv_id: '2610.17471'
+        doi: 10.48550/arxiv.2610.17471
       - title: Scaling Laws for Agent Harnesses via Effective Feedback Compute
         link: https://www.semanticscholar.org/paper/9fa36859fd4a79b304076d319ad5f4cf353d1ee9
         arxiv_id: '2605.29682'
@@ -445,6 +451,7 @@ papers:
       - title: 'SHarP: Saliency-based Pruning of Agent Harnesses'
         link: https://www.semanticscholar.org/paper/ca9b2105ffc695eff61a5c519d1ee5c6d9ea9589
         arxiv_id: '2610.04178'
+        doi: 10.48550/arxiv.2610.04178
       - title: Skill-based Agentic Evaluation for Real-time Data Science Tasks
         link: https://www.semanticscholar.org/paper/98a925ae85a1feaa63791df2a995640f515419be
         arxiv_id: '2609.16487'
@@ -823,6 +830,7 @@ papers:
       - title: Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition
         link: https://www.semanticscholar.org/paper/192fd3b5d9dbad85b386fdda9c244e0ad67f3e3d
         arxiv_id: '2610.12341'
+        doi: 10.48550/arxiv.2610.12341
       - title: Frontier Coding Agents Can Now Implement an AlphaZero Self-Play Machine Learning Pipeline For Connect Four That Performs Comparably to an External Solver
         link: https://www.semanticscholar.org/paper/e28464b8a6dd6f0f50bc549b598e9d82f10b45ab
         arxiv_id: '2604.25067'
@@ -841,9 +849,10 @@ papers:
       - title: 'Trace2Eval: Contextualized Evaluation of Coding Agents from Real-World Traces'
         link: https://www.semanticscholar.org/paper/4080ff0c00ecaf74c91890a43a85700aadb475a6
         arxiv_id: '2611.06506'
-      - title: 'When Agents Fail: Model or Harness--Who''s to Blame?'
+      - title: 'When Agents Fail: Model or Harness-Who''s to Blame?'
         link: https://www.semanticscholar.org/paper/06cababf3ab1ce5ed336f106edf7cb9c7fc011b9
         arxiv_id: '2610.32483'
+        doi: 10.48550/arxiv.2610.32483
     ads:
       query: 2025arXiv251026852F
       citations: 6
