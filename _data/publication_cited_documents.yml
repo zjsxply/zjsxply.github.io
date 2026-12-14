@@ -4,8 +4,11 @@ papers:
       query:
       - '5554083676653175677'
       - '10581113726319067053'
-      citations: 80
+      citations: 82
       documents:
+      - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
+        link: https://arxiv.org/abs/2609.04218
+        arxiv_id: '2609.04218'
       - title: A Survey on AI Agent Harness
         link: https://www.researchgate.net/profile/Zhongwei-Xie-3/publication/404675561_A_Survey_on_AI_Agent_Harness/links/6a187d5c2f87006ac07dc739/A-Survey-on-AI-Agent-Harness.pdf
       - title: 'Agent harness engineering: A survey'
@@ -127,6 +130,8 @@ papers:
       - title: Harnesses for Inference-Time Alignment over Execution Trajectories
         link: https://arxiv.org/abs/2605.21516
         arxiv_id: '2605.21516'
+      - title: Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling
+        link: https://www.sciencedirect.com/science/article/pii/S0952197626029933
       - title: 'Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents'
         link: https://arxiv.org/abs/2606.20631
         arxiv_id: '2606.20631'
@@ -224,6 +229,8 @@ papers:
       - title: Towards Portable Specification of the Agent Harness
         link: https://arxiv.org/abs/2610.40917
         arxiv_id: '2610.40917'
+      - title: Towards Portable Specification of the Agent Harness
+        link: https://link.springer.com/article/10.1007/s13347-026-01248-5
       - title: 'When Agents Act Unwatched: The Reduced-Supervision Paradox in Agentic AI'
         link: https://arxiv.org/abs/2609.29547
         arxiv_id: '2609.29547'
@@ -501,7 +508,7 @@ papers:
         doi: 10.48550/arxiv.2607.09996
     ads:
       query: 2026arXiv260325723P
-      citations: 77
+      citations: 80
       documents:
       - title: 'A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260904218K/abstract
@@ -618,6 +625,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260614502Z/abstract
         arxiv_id: '2606.14502'
         doi: 10.48550/arxiv.2606.14502
+      - title: 'From Question Answering to Task Completion: A Survey on Agent System and Harness Design'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv260620683G/abstract
+        arxiv_id: '2606.20683'
+        doi: 10.48550/arxiv.2606.20683
       - title: 'HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261019654J/abstract
         arxiv_id: '2610.19654'
@@ -773,6 +784,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260605828G/abstract
         arxiv_id: '2606.05828'
         doi: 10.48550/arxiv.2606.05828
+      - title: 'T2I-SEH: Towards Self-Evolving Text-to-Image Harness via Effect-Conditioned Harness Learning'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv261138781S/abstract
+        arxiv_id: '2611.38781'
+        doi: 10.48550/arxiv.2611.38781
       - title: Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260817433L/abstract
         arxiv_id: '2608.17433'
@@ -787,6 +802,10 @@ papers:
       - title: Towards Portable Specification of the Agent Harness
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261040917G/abstract
         arxiv_id: '2610.40917'
+      - title: 'Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv260508741Z/abstract
+        arxiv_id: '2605.08741'
+        doi: 10.48550/arxiv.2605.08741
       - title: 'WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv260905171Z/abstract
         arxiv_id: '2609.05171'
@@ -807,12 +826,15 @@ papers:
     google_scholar:
       query:
       - '9187625130475749521'
-      citations: 5
+      citations: 6
       documents:
       - title: 'EvoLedger: Evidence-Preserving Test-Time Evolution for LLM Agents'
         link: https://www.researchgate.net/profile/Kaijie-Chen-5/publication/413652402_EvoLedger_Evidence-Preserving_Test-Time_Evolution_for_LLM_Agents/links/6a8f45aeb01e1c11dfe7fc12/EvoLedger-Evidence-Preserving-Test-Time-Evolution-for-LLM-Agents.pdf
       - title: 'From Experience to Evidence: Reliable Agent Evolution at Test Time'
         link: https://openreview.net/forum?id=ADwnqXA7s6
+      - title: 'Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth'
+        link: https://arxiv.org/abs/2612.09581
+        arxiv_id: '2612.09581'
       - title: 'Read, Route, Patch: Robust Test-Time Evolution for LLM Agents'
         link: https://arxiv.org/abs/2611.18585
         arxiv_id: '2611.18585'
@@ -825,7 +847,7 @@ papers:
         link: https://openreview.net/forum?id=FAZM1G8JJZ
     semantic_scholar:
       query: arXiv:2510.26852
-      citations: 7
+      citations: 8
       documents:
       - title: Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition
         link: https://www.semanticscholar.org/paper/192fd3b5d9dbad85b386fdda9c244e0ad67f3e3d
@@ -835,6 +857,9 @@ papers:
         link: https://www.semanticscholar.org/paper/e28464b8a6dd6f0f50bc549b598e9d82f10b45ab
         arxiv_id: '2604.25067'
         doi: 10.48550/arxiv.2604.25067
+      - title: 'Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth'
+        link: https://www.semanticscholar.org/paper/f9e60a77a64eb387f0f6bb49d5f0ffdae85dca97
+        arxiv_id: '2612.09581'
       - title: 'MonoScale: Scaling Multi-Agent System with Monotonic Improvement'
         link: https://www.semanticscholar.org/paper/cd90d68127074b07c0bb55a66275ee2f3ee88a63
         arxiv_id: '2601.23219'
@@ -855,7 +880,7 @@ papers:
         doi: 10.48550/arxiv.2610.32483
     ads:
       query: 2025arXiv251026852F
-      citations: 6
+      citations: 7
       documents:
       - title: Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261012341Y/abstract
@@ -877,6 +902,10 @@ papers:
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261118585C/abstract
         arxiv_id: '2611.18585'
         doi: 10.48550/arxiv.2611.18585
+      - title: 'SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems'
+        link: https://ui.adsabs.harvard.edu/abs/2026arXiv260603544P/abstract
+        arxiv_id: '2606.03544'
+        doi: 10.48550/arxiv.2606.03544
       - title: 'Trace2Eval: Contextualized Evaluation of Coding Agents from Real-World Traces'
         link: https://ui.adsabs.harvard.edu/abs/2026arXiv261106506S/abstract
         arxiv_id: '2611.06506'
