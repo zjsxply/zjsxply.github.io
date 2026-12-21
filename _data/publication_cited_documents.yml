@@ -41,7 +41,7 @@ papers:
         link: https://arxiv.org/abs/2604.22937
         arxiv_id: '2604.22937'
       - title: 'AutoSaddler: Automatic harness optimization with durable updates from agent execution traces'
-        link: https://arxiv.org/abs/2608.23041
+        link: https://arxiv.org/pdf/2608.23041
         arxiv_id: '2608.23041'
       - title: 'Beyond the model: Demystifying harness effects in software engineering agents'
         link: https://arxiv.org/abs/2609.32459
@@ -49,7 +49,7 @@ papers:
       - title: Can Large Language Models Approximate Human Editorial Judgment?
         link: https://indexerlabs.com/IndexerLabs_Overlap_Report.pdf
       - title: 'Cineforge: Self-improving agents for long-horizon video generation'
-        link: https://arxiv.org/abs/2608.29621
+        link: https://arxiv.org/pdf/2608.29621
         arxiv_id: '2608.29621'
       - title: Code as agent harness
         link: https://arxiv.org/abs/2605.18747
@@ -78,7 +78,7 @@ papers:
         arxiv_id: '2608.28590'
       - title: Embodied Agentic Harnesses for Physical Intelligence A Survey
         link: https://engrxiv.org/preprint/view/8297
-      - title: 'EvoSafeHarness: Evolving Model-and Domain-Specific Harnesses for Securing Agents'
+      - title: 'Evosafeharness: Evolving model-and domain-specific harnesses for securing agents'
         link: https://arxiv.org/abs/2609.05903
         arxiv_id: '2609.05903'
       - title: Execution Control Harness for Governed LLM-Based Code Generation
@@ -122,7 +122,7 @@ papers:
         link: https://arxiv.org/abs/2605.30621
         arxiv_id: '2605.30621'
       - title: 'Harness-Zero: Harness Distillation via Agent-as-Harness'
-        link: https://arxiv.org/abs/2609.24974
+        link: https://arxiv.org/pdf/2609.24974
         arxiv_id: '2609.24974'
       - title: 'HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?'
         link: https://arxiv.org/abs/2609.01437
@@ -150,7 +150,7 @@ papers:
       - title: 'Loop Engineering for Agentic Software Systems: LEAF Architecture, Pattern Taxonomy, Use Cases, Evaluation, Challenges and Future Directions'
         link: https://onlinelibrary.wiley.com/doi/abs/10.1111/exsy.70442
       - title: 'LoopArena: Benchmarking models as runtime controllers for loop engineering'
-        link: https://arxiv.org/abs/2608.28281
+        link: https://arxiv.org/pdf/2608.28281
         arxiv_id: '2608.28281'
       - title: Making Agent Harnesses Readable Lets Teams Edit Agent Behavior Without Breaking It
         link: https://hackernoon.com/making-agent-harnesses-readable-lets-teams-edit-agent-behavior-without-breaking-it
@@ -174,7 +174,7 @@ papers:
       - title: Performance Verification of Semantic Routing Based on Lightweight LLMs in Financial Air-Gapped Environments
         link: https://ieeexplore.ieee.org/abstract/document/11749528/
       - title: 'Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile Planner Agents'
-        link: https://arxiv.org/abs/2609.29892
+        link: https://arxiv.org/pdf/2609.29892
         arxiv_id: '2609.29892'
       - title: 'Reliable Before Profitable: QuantHarness for Governing Financial Strategy Development with LLM Agents'
         link: https://arxiv.org/abs/2610.26101
